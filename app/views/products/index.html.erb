@@ -1,0 +1,21 @@
+<h1><%= t('products.index.title') %></h1>
+
+<div id="products">
+  <% @products.each do |product| %>
+    <div class="card mb-3">
+      <div class="card-body">
+        <h5><%= product.title %></h5>
+        <p>
+          <strong><%= t('activerecord.attributes.product.price') %>:</strong>
+          <%= number_to_currency(product.price) %>
+        </p>
+        
+        <%= link_to t('actions.show'), product, class: "btn btn-primary btn-sm" %>
+        <%= link_to t('actions.edit'), edit_product_path(product), class: "btn btn-secondary btn-sm" %>
+        <%= button_to t('actions.delete'), product, method: :delete, form: { data: { turbo_confirm: t('actions.confirm') } }, class: "btn btn-danger btn-sm mt-1" %>
+      </div>
+    </div>
+  <% end %>
+</div>
+
+<%= link_to t('products.index.new_product'), new_product_path, class: "btn btn-success" %>

@@ -1,0 +1,12 @@
+<% content_for :title, "Зміна продукту" %>
+
+<h1>Зміна продукту</h1>
+
+<%= render "form", product: @product %>
+
+<br>
+
+<div class="mt-3">
+  <%= link_to "Показати цей продукт", @product, class: "btn btn-primary" %> |
+  <%= link_to "Назад до продуктів", products_path, class: "btn btn-primary" %>
+</div>

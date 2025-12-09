@@ -1,0 +1,156 @@
+uk:
+  # Загальні налаштування
+  hello: "Привіт"
+  site_name: "OnlineStore"
+  
+  menu:
+    home: "Головна"
+    products: "Товари"
+    about: "Про нас"
+    contact: "Контакти"
+    login: "Увійти"
+    logout: "Вийти"
+    register: "Реєстрація"
+    profile: "Привіт, %{email}"
+
+
+  time:
+    formats:
+      default: "%d.%m.%Y %H:%M"
+      short: "%d %b %H:%M"
+      long: "%d %B %Y %H:%M"
+  
+  date:
+    formats:
+      default: "%d.%m.%Y"
+      short: "%d %b"
+      long: "%d %B %Y"
+  # Загальні дії (кнопки)
+  actions:
+    new: "Створити"
+    edit: "Редагувати"
+    show: "Переглянути"
+    delete: "Видалити"
+    back: "Назад"
+    save: "Зберегти"
+    confirm: "Ви впевнені?"
+    update: "Оновити"
+
+  # Специфіка товарів
+  products:
+    index:
+      title: "Каталог товарів"
+      new_product: "Додати новий товар"
+    show:
+      reviews: "Відгуки покупців"
+      add_review: "Залишити відгук"
+    form:
+      title: "Дані товару"
+
+  # Flash-повідомлення (для контролерів)
+  flash:
+    products:
+      create: { notice: "Товар успішно створено." }
+      update: { notice: "Товар успішно оновлено." }
+      destroy: { notice: "Товар успішно видалено." }
+    comments:
+      create: { notice: "Відгук додано." }
+
+  # Переклад моделей та полів (ActiveRecord)
+  activerecord:
+    models:
+      product: "Товар"
+      comment: "Відгук"
+      user: "Користувач"
+    attributes:
+      product:
+        title: "Назва"
+        description: "Опис"
+        price: "Ціна"
+        stock: "Кількість"
+      comment:
+        author: "Автор"
+        body: "Текст відгуку"
+
+      user:
+        email: "Електронна пошта"
+        password: "Пароль"
+        password_confirmation: "Підтвердження пароля"   
+  # Devise переклади
+  devise:
+
+    sessions:
+      new:
+        sign_in: "Увійти до свого акаунту"
+    registrations:        
+      new:
+        sign_up: "Створити новий акаунт"    
+    passwords:
+      new:
+        forgot_your_password: "Забули пароль?"          
+      edit:
+        change_your_password: "Змінити пароль"    
+    confirmations:
+      new:
+        resend_confirmation_instructions: "Відправити лист підтвердження повторно"  
+    mailer:
+      confirmation_instructions:
+        subject: "Підтвердьте свій акаунт"  
+      reset_password_instructions:
+        subject: "Скидання пароля"  
+      unlock_instructions:  
+        subject: "Інструкції для розблокування акаунту"   
+
+        subject: "Unlock your account"
+
+  feedback:
+    new:
+      title: "Зв'яжіться з нами"
+    form:
+      name: "Ваше ім'я"
+      email: "Ваша електронна пошта"
+      message: "Ваше повідомлення"
+    flash:
+      create:
+        notice: "Дякуємо за ваш відгук! Ми зв'яжемося з вами найближчим часом."
+  pages:
+
+    home:
+      welcome: "Ласкаво просимо до OnlineStore!"
+      description: "Тут ви знайдете все необхідне."
+    about:
+      title: "Про наш магазин"
+      content: "Ми продаємо найкращу техніку з 2025 року. Наші контакти: store@example.com"
+
+  actions:
+    home: "На головну"
+    products: "Перейти до товарів"
+    about: "Про нас"
+    contact: "Зв'язатися з нами"
+    submit: "Відправити"
+    read_more: "Читати далі"
+    leave_review: "Залишити відгук"
+  reviews:
+    title: "Відгуки покупців"
+    no_reviews: "Поки що немає відгуків."
+    add_review: "Додати відгук"
+    form:
+      author_name: "Ваше ім'я"
+      content: "Ваш відгук"
+      submit: "Додати відгук" 
+  products:
+    create:
+      success: "Товар успішно створено."    
+    update:
+      success: "Товар успішно оновлено."  
+    destroy:
+      success: "Товар успішно видалено."
+  comments:
+    create:
+      success: "Відгук додано." 
+  feedback:
+    create:
+      success: "Дякуємо за ваш відгук! Ми зв'яжемося з вами найближчим часом."  
+
+
+  

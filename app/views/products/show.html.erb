@@ -1,0 +1,36 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @product %>
+
+<div class="mt-3">
+  <%= link_to t('actions.edit') + " " + t('activerecord.models.product'), edit_product_path(@product), class: "btn btn-primary" %> |
+  <%= link_to t('actions.back'), products_path, class: "btn btn-primary" %>
+
+  <%= button_to t('actions.delete'), @product, method: :delete, class: "btn btn-danger", style: "margin-top: 10px;" %>
+</div>
+<hr class="my-5">
+
+<h3><%= t('products.show.reviews') %></h3>
+<% @product.comments.each do |comment| %>
+  <div class="card mb-2">
+    <div class="card-body">
+      <strong><%= comment.author %></strong>
+      <p><%= comment.body %></p>
+    </div>
+  </div>
+<% end %>
+
+<div class="card bg-light p-3 mt-4">
+  <h4><%= t('products.show.add_review') %></h4>
+  <%= form_with(model: [ @product, @product.comments.build ], local: true) do |form| %>
+    <div class="mb-3">
+      <%= form.label :author, t('activerecord.attributes.comment.author'), class: "form-label" %>
+      <%= form.text_field :author, class: "form-control" %>
+    </div>
+    <div class="mb-3">
+      <%= form.label :body, t('activerecord.attributes.comment.body'), class: "form-label" %>
+      <%= form.text_area :body, class: "form-control" %>
+    </div>
+    <%= form.submit t('actions.submit'), class: "btn btn-primary" %>
+  <% end %>
+</div>

@@ -1,0 +1,18 @@
+<h1 ><%= t('feedback.new.title') %></h1>
+<%= form_with url: feedback_create_path, local: true, method: :post do |form| %>
+  <p class="mb-3">
+    <%= form.label :name, t('activerecord.attributes.feedback.name'), class: "form-label" %><br>
+    <%= form.text_field :name, class: "form-control" %>
+  </p>
+  <p class="mb-3">
+    <%= form.label :email, t('activerecord.attributes.feedback.email'), class: "form-label" %><br>
+    <%= form.email_field :email, class: "form-control" %>
+  </p>
+  <p class="mb-3">
+    <%= form.label :message, t('activerecord.attributes.feedback.message'), class: "form-label" %><br>
+    <%= form.text_area :message, class: "form-control" %>
+  </p>
+  <p>
+    <%= form.submit t('actions.submit'), class: "btn btn-primary" %>
+  </p>
+<% end %>

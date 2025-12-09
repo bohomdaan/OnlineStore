@@ -1,0 +1,36 @@
+<%= form_with(model: product) do |form| %>
+<% if product.errors.any? %>
+  <div class="alert alert-danger">
+    <h4>Виявлено помилок: <%= product.errors.count %></h4>
+    <ul>
+      <% product.errors.full_messages.each do |message| %>
+        <li><%= message %></li>
+      <% end %>
+    </ul>
+  </div>
+<% end %>
+
+  <div class="mb-3">
+    <%= form.label :title, t('activerecord.attributes.product.title'), class: "form-label" %>
+    <%= form.text_field :title, class: "form-control" %>
+  </div>
+
+  <div class="mb-3">
+    <%= form.label :description, t('activerecord.attributes.product.description'), class: "form-label" %>
+    <%= form.text_area :description, class: "form-control" %>
+  </div>
+
+  <div class="mb-3">
+    <%= form.label :price, t('activerecord.attributes.product.price'), class: "form-label" %>
+    <%= form.text_field :price, class: "form-control" %>
+  </div>
+
+  <div class="mb-3">
+    <%= form.label :stock, t('activerecord.attributes.product.stock'), class: "form-label" %>
+    <%= form.number_field :stock, class: "form-control" %>
+  </div>
+
+  <div class="mb-3">
+    <%= form.submit t('actions.save'), class: "btn btn-primary" %>
+  </div>
+<% end %>
